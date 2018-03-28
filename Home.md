@@ -1,5 +1,14 @@
 Example Javascript for calling the trace service.
 
+To run this with node 
+1. install the "request" package. 
+
+	c:\> npm install request
+
+2. Update the run.js file with your UP user-id and password.
+3. Run it
+	c:\> node run.js
+
 
     var tokenRequest = require('request');
 
